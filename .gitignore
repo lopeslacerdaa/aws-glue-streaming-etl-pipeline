@@ -13,3 +13,6 @@ data/processed/*.parquet
 *.snappy.parquet
 .DS_Store
 Thumbs.db
+*.docx
+docs/*_PD.pdf
+~$*
